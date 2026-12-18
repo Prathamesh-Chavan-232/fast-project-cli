@@ -1,0 +1,19 @@
+{
+  "name": "fastproject",
+  "version": "1.0.0",
+  "description": "Start a project from your own templates, an official starter, or any GitHub repo.",
+  "type": "module",
+  "bin": {
+    "fastproject": "bin/fastproject.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0"
+  }
+}
